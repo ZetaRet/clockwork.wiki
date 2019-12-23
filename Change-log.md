@@ -1,0 +1,13 @@
+## Change log:  
+
+__v1.2.0__  
+
+- add `version` and `license` in `protossdox.json`  
+
+__v1.1.2__  
+
+- `protossdox.json` ext list  
+
+__v1.1.1__  
+
+- `vscode` snippets  
