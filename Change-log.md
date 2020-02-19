@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.2.1__  
+
+- add `MutationObserver` options in `ProtoHTML` as argument  
+- reformat `ProtoHTML`  
+
 __v1.2.0__  
 
 - add `version` and `license` in `protossdox.json`  
