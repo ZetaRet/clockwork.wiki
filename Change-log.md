@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.3.0__  
+
+- optimize source  
+
 __v1.2.1__  
 
 - add `MutationObserver` options in `ProtoHTML` as argument  
