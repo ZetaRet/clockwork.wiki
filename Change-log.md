@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.4.0__  
+
+- add static interface to `@types`  
+- update `DisplayObject`  
+
 __v1.3.2__  
 
 - add `TypeScript` descriptor support  
