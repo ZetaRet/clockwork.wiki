@@ -1,5 +1,13 @@
 ## Change log:  
 
+__v1.3.2__  
+
+- add `TypeScript` descriptor support  
+
+__v1.3.1__  
+
+- update image links in `README.md`  
+
 __v1.3.0__  
 
 - optimize source  
