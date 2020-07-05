@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.4.2__  
+
+- update `.d.ts` to CTOR interface  
+- add `abstracts` as `TypeScript` classes  
+
 __v1.4.1__  
 
 - update `.d.ts` files  
