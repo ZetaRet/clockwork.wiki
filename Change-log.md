@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.4.1__  
+
+- update `.d.ts` files  
+- install embodiment of `TypeScript` as `index.ts` + `index.js`  
+
 __v1.4.0__  
 
 - add static interface to `@types`  
