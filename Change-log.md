@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.4__  
+
+- update `Graphics` in `@types`  
+
 __v1.4.3__  
 
 - add `Shape` to `d.ts`  
