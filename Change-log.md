@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.4.3__  
+
+- add `Shape` to `d.ts`  
+- update interfaces  
+
 __v1.4.2__  
 
 - update `.d.ts` to CTOR interface  
