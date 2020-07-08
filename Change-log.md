@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.5__  
+
+- update global interfaces and CTOR in `@types`  
+
 __v1.4.4__  
 
 - update `Graphics` in `@types`  
