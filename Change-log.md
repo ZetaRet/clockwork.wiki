@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.7__  
+
+- add more `UI` to `d.ts`  
+
 __v1.4.6__  
 
 - update `index.js` and `abstracts`  
