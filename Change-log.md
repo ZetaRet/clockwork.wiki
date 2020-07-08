@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.6__  
+
+- update `index.js` and `abstracts`  
+
 __v1.4.5__  
 
 - update global interfaces and CTOR in `@types`  
