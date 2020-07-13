@@ -1,5 +1,11 @@
 ## Change log:  
 
+__v1.4.8__  
+
+- add more `UI` to `d.ts`  
+- update index  
+- update dox  
+
 __v1.4.7__  
 
 - add more `UI` to `d.ts`  
