@@ -1,5 +1,9 @@
 ## Change log:  
 
+__v1.4.9__  
+
+- update `events`  
+
 __v1.4.8__  
 
 - add more `UI` to `d.ts`  
