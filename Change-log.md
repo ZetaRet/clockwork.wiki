@@ -1,5 +1,10 @@
 ## Change log:  
 
+__v1.5.0__  
+
+- add `package.json`  
+- update dox  
+
 __v1.4.9__  
 
 - update `events`  
